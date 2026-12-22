@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/hlth-20065-regulatory-science-medical-devices-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25540794"
 date-released: "2026-12-23"
 keywords:
   - lean4
