@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20065: Regulatory Science and Big Data for Medical Device Safety Innovation",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20065: Regulatory Science and Big Data for Medical Devices (Erdman, Keefe & Schiestl, IEEE TBME 2013)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "regulatory-science",
+    "medical-devices",
+    "big-data",
+    "hlth-20065"
+  ]
+}
